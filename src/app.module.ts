@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { AppConfigModule } from './app-config/app-config.module.js';
+import { PersistenceModule } from './persistence/persistence.module.js';
 
 @Module({
   imports: [
@@ -9,6 +10,7 @@ import { AppConfigModule } from './app-config/app-config.module.js';
       cache: true,
     }),
     AppConfigModule,
+    PersistenceModule,
   ],
   controllers: [],
   providers: [],
